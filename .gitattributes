@@ -1,0 +1,11 @@
+* text=auto
+.gitattributes text eol=lf
+.gitignore text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+config/*.json text eol=lf
+examples/*.json text eol=lf
+data/fitting/packets.csv text eol=lf
+data/provenance.json -text whitespace=cr-at-eol
+results/** -text whitespace=cr-at-eol

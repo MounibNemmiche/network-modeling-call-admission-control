@@ -1,0 +1,37 @@
+{
+  "name": "Short smoke run",
+  "fitting": "../data/fitting/packets.csv",
+  "master_seed": 20261208,
+  "shaper": {
+    "rho": 350596.3370833333,
+    "b": 5250385,
+    "Bi": 5250384,
+    "Bo": 5250385,
+    "mu": 1308892.9917777777
+  },
+  "link": {
+    "c_Bps": 5250000,
+    "B_q_bytes": 28000000
+  },
+  "cac": {
+    "delta_s": 0.1,
+    "epsilons": [0.001, 0.01, 0.1],
+    "primary_epsilon": 0.01,
+    "sensitivity_delta_s": [0.05, 0.2]
+  },
+  "buffer_probe_bytes": [14000000, 21000000, 28000000],
+  "dimension_buffer_bytes": [0, 14000000, 21000000, 28000000, 75000000],
+  "phases": {
+    "calibration": {"replications": 1, "warmup_s": 20, "measurement_s": 40},
+    "main": {"replications": 1, "warmup_s": 20, "measurement_s": 40},
+    "confirm": {"replications": 1, "warmup_s": 20, "measurement_s": 40}
+  },
+  "curves": {
+    "queue_points": 20,
+    "queue_max_bytes": 80000000,
+    "delay_points": 20,
+    "delay_max_s": 30
+  },
+  "peak_window_s": [0.001, 0.01, 0.1, 1],
+  "bootstrap_resamples": 200
+}

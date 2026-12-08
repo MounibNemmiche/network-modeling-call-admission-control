@@ -1,0 +1,45 @@
+{
+  "phase": "calibration",
+  "index": 3,
+  "fingerprint": "6a037b62678c476068541e1434cef95416672adaff6545b4eb54ab4d03ab9ffe",
+  "warmup_s": 300,
+  "measurement_s": 3600,
+  "call_seeds": [
+    14901547397716278375
+  ],
+  "packets_generated": 577736,
+  "packets_shaped": 577736,
+  "input_drops": 0,
+  "output_drops": 0,
+  "source_Bps": 232142.84027777778,
+  "shaped_Bps": 232142.84027777778,
+  "peak_excess_bytes": 1452.0009698867798,
+  "token_excess_bytes": 5250647.500206232,
+  "serialization_peak_Bps": 1308892.9950846185,
+  "windows": [
+    {
+      "window_s": 0.001,
+      "wire_peak_Bps": 1308892.9920444342,
+      "completion_peak_Bps": 2708000.0,
+      "raw_peak_Bps": 164076000.0
+    },
+    {
+      "window_s": 0.01,
+      "wire_peak_Bps": 1308892.991806348,
+      "completion_peak_Bps": 1452000.0,
+      "raw_peak_Bps": 53149800.0
+    },
+    {
+      "window_s": 0.1,
+      "wire_peak_Bps": 1308892.9917780752,
+      "completion_peak_Bps": 1323410.0,
+      "raw_peak_Bps": 23556350.0
+    },
+    {
+      "window_s": 1,
+      "wire_peak_Bps": 1308892.9917777777,
+      "completion_peak_Bps": 1310343.0,
+      "raw_peak_Bps": 10241928.0
+    }
+  ]
+}
